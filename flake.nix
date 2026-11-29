@@ -10,24 +10,24 @@
     flake-utils.lib.eachDefaultSystem (system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        version = "1.22.0";
+        version = "1.22.1";
 
         srcs = {
           x86_64-linux = {
             url = "https://github.com/skyhook-io/radar/releases/download/v${version}/radar_v${version}_linux_amd64.tar.gz";
-            hash = "sha256-DsklHgYhSZJkGgaNoTqc4ltX5JU2bfJsRcrOLsrhM5o=";
+            hash = "sha256-YUdHnxH6afE+aClKR/PdaRO2EXEgrulABR0QWR6hY60=";
           };
           aarch64-linux = {
             url = "https://github.com/skyhook-io/radar/releases/download/v${version}/radar_v${version}_linux_arm64.tar.gz";
-            hash = "sha256-NKTrseHNjGsyH2CWDZZYgriobRNJOQChnuoOTe64E7c=";
+            hash = "sha256-qfPBoHI4ah6wVeXhqwsy5HbYDAlsF/jhqAF6jM1N8v0=";
           };
           x86_64-darwin = {
             url = "https://github.com/skyhook-io/radar/releases/download/v${version}/radar_v${version}_darwin_amd64.tar.gz";
-            hash = "sha256-ZGRHnGSz0YAS3eqTdmYVtcpmMk+jyOTZmhAgkMe9ZgM=";
+            hash = "sha256-3Sc2X4B58eFi/Ad+RFsbm8/m7bD70KejaLs2/+bbyGw=";
           };
           aarch64-darwin = {
             url = "https://github.com/skyhook-io/radar/releases/download/v${version}/radar_v${version}_darwin_arm64.tar.gz";
-            hash = "sha256-89030Z0RzL4Esf4e04nZxcObORljif470ysHo4HXe+c=";
+            hash = "sha256-FfEdhVSVjEo0rtb2znyoRB0MLtEQoGogr3GFFdsEjN4=";
           };
         };
 
